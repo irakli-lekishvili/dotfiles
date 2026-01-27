@@ -72,7 +72,7 @@ export default function InlineColumnCreate({ onCancel, onCreated }: InlineColumn
   const isDisabled = !columnName.trim() || isSaving;
 
   return (
-    <div className="min-w-[264px] max-w-[264px] bg-white border-1 border-[#18181B] rounded-lg p-3 animate-in fade-in slide-in-from-right-2 duration-200 h-[75px]">
+    <div className="min-w-[264px] bg-white border-1 border-[#18181B] rounded-lg p-3 animate-in fade-in slide-in-from-right-2 duration-200 h-[75px]">
       <div className="flex items-center gap-2">
         <input
           ref={inputRef}
