@@ -72,7 +72,7 @@ export default function InlineColumnCreate({ onCancel, onCreated }: InlineColumn
   const isDisabled = !columnName.trim() || isSaving;
 
   return (
-    <div className="min-w-[264px] max-w-[264px] bg-white border-1 border-[#18181B] rounded-lg p-3 animate-in fade-in slide-in-from-right-2 duration-200 h-[75px]">
+    <div className="max-w-[264px] bg-white border-1 border-[#18181B] rounded-lg p-3 animate-in fade-in slide-in-from-right-2 duration-200 h-[75px]">
       <div className="flex items-center gap-2">
         <input
           ref={inputRef}
@@ -89,7 +89,7 @@ export default function InlineColumnCreate({ onCancel, onCreated }: InlineColumn
           onClick={handleSave}
           disabled={isDisabled}
           className={cn(
-            "flex justify-center items-center gap-1 px-3 py-1 text-white bg-[#18181B] rounded-lg transition-colors shrink-0 min-w-[64px]",
+            "flex justify-center items-center gap-1 px-3 py-1 text-white bg-[#18181B] rounded-lg transition-colors shrink-0",
             isDisabled ? "bg-[#E4E4E7] text-[#A1A1AA] cursor-not-allowed" : "cursor-pointer"
           )}
         >
